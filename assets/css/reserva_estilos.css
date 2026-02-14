@@ -1,0 +1,829 @@
+/* C:\xampp3\htdocs\barberia_futurista\assets\css\reserva_estilos.css */
+
+/* Variables de colores */
+:root {
+    --primary: #1f138b; /* Marrón barbería */
+    --secondary: #1ed2d2;
+    --accent: #FFD700; /* Dorado */
+    --light: #F5F5DC; /* Beige claro */
+    --dark: #222;
+    --success: #28a745;
+    --warning: #ffc107;
+    --danger: #dc3545;
+    --gray-light: #f8f9fa;
+    --gray: #6c757d;
+    --white: #ffffff;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+/* Reset y estilos base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: var(--dark);
+    line-height: 1;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    color: var(--white);
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    transform: translate(30%, -30%);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 2;
+}
+
+.logo i {
+    font-size: 2.8rem;
+    color: var(--accent);
+    animation: pulse 2s infinite;
+}
+
+.logo h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Progreso */
+.progreso {
+    margin-top: 30px;
+    position: relative;
+    z-index: 2;
+}
+
+.pasos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.paso {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 2;
+    flex: 1;
+}
+
+.circulo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--white);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.4rem;
+    border: 4px solid var(--white);
+    transition: var(--transition);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.paso.activo .circulo {
+    background: var(--accent);
+    color: var(--dark);
+    transform: scale(1.1);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.paso.completado .circulo {
+    background: var(--success);
+    color: var(--white);
+}
+
+.texto-paso {
+    margin-top: 10px;
+    font-size: 0.95rem;
+    text-align: center;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.linea {
+    flex: 1;
+    height: 6px;
+    background: var(--white);
+    margin: 0 10px;
+    position: relative;
+    top: -30px;
+    border-radius: 3px;
+}
+
+.linea.completada {
+    background: var(--success);
+}
+
+/* Contenido principal */
+.contenido-principal {
+    padding: 40px;
+    min-height: 500px;
+    background: linear-gradient(135deg, #1c4f9b 0%, #e4e8f0 100%);
+}
+
+.formulario-reserva {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    animation: slideUp 0.5s ease-out;
+}
+
+/* Títulos de pasos */
+.titulo-paso {
+    color: var(--primary);
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 4px solid var(--accent);
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.titulo-paso i {
+    color: var(--secondary);
+    font-size: 1.5rem;
+}
+
+.descripcion-paso {
+    color: var(--gray);
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+}
+
+/* Campos de formulario */
+.grupo-formulario {
+    margin-bottom: 25px;
+}
+
+.grupo-formulario label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: var(--dark);
+    font-size: 1rem;
+}
+
+.grupo-formulario input,
+.grupo-formulario select {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: var(--transition);
+    font-family: 'Montserrat', sans-serif;
+}
+
+.grupo-formulario input:focus,
+.grupo-formulario select:focus {
+    border-color: var(--primary);
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(139, 69, 19, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Grid de servicios */
+.grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.card-servicio {
+    background: var(--white);
+    border-radius: 15px;
+    padding: 25px;
+    border: 3px solid transparent;
+    cursor: pointer;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-servicio::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: var(--primary);
+    transform: scaleX(0);
+    transition: var(--transition);
+}
+
+.card-servicio:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-servicio:hover::before {
+    transform: scaleX(1);
+}
+
+.card-servicio.seleccionado {
+    border-color: var(--primary);
+    background: linear-gradient(135deg, #fff, var(--light));
+    transform: translateY(-5px);
+}
+
+.card-servicio.seleccionado::before {
+    transform: scaleX(1);
+}
+
+.precio {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: var(--primary);
+    color: var(--white);
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 10px rgba(139, 69, 19, 0.3);
+}
+
+.card-servicio h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.card-servicio p {
+    color: var(--gray);
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+.detalles-servicio {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+.detalles-servicio i {
+    color: var(--secondary);
+    margin-right: 5px;
+}
+
+/* Selector de fecha y hora */
+.selector-fecha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.calendario, .horarios {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.grid-horas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+    max-height: 300px;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+.hora-slot {
+    padding: 15px;
+    background: var(--gray-light);
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: var(--transition);
+    font-weight: 500;
+}
+
+.hora-slot:hover {
+    background: var(--light);
+    border-color: var(--secondary);
+    transform: scale(1.05);
+}
+
+.hora-slot.seleccionada {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(139, 69, 19, 0.3);
+}
+
+.sin-horarios {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 30px;
+    background: var(--gray-light);
+    border-radius: 10px;
+    color: var(--gray);
+    font-style: italic;
+}
+
+/* Grid de barberos */
+.grid-barberos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.card-barbero {
+    background: var(--white);
+    border-radius: 15px;
+    padding: 25px;
+    border: 3px solid transparent;
+    cursor: pointer;
+    transition: var(--transition);
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-barbero:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-barbero.seleccionado {
+    border-color: var(--primary);
+    background: linear-gradient(135deg, #fff, var(--light));
+    transform: translateY(-5px);
+}
+
+.avatar-barbero {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 20px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    color: var(--white);
+}
+
+.card-barbero h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.especialidad {
+    color: var(--secondary);
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.horario-barbero {
+    background: var(--gray-light);
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+.boton-seleccionar {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition);
+    font-weight: 600;
+    font-size: 0.95rem;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.boton-seleccionar:hover {
+    background: var(--secondary);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(139, 69, 19, 0.3);
+}
+
+/* Opción automática */
+.opcion-automatica {
+    margin-bottom: 30px;
+}
+
+.opcion-automatica .card-barbero {
+    text-align: left;
+}
+
+.opcion-automatica h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.recomendacion {
+    color: var(--success);
+    font-weight: 500;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Botones de navegación */
+.botones-navegacion {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 3px solid #eee;
+}
+
+.btn {
+    padding: 14px 35px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-anterior {
+    background: var(--gray-light);
+    color: var(--gray);
+}
+
+.btn-anterior:hover {
+    background: #e9ecef;
+    transform: translateX(-5px);
+}
+
+.btn-siguiente {
+    background: var(--primary);
+    color: var(--white);
+    box-shadow: 0 4px 15px rgba(139, 69, 19, 0.3);
+}
+
+.btn-siguiente:hover {
+    background: var(--secondary);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(139, 69, 19, 0.4);
+}
+
+.btn-confirmar {
+    background: var(--success);
+    color: var(--white);
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+}
+
+.btn-confirmar:hover {
+    background: #218838;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(40, 167, 69, 0.4);
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* Resumen de cita */
+.confirmacion-exitosa {
+    text-align: center;
+    padding: 40px;
+}
+
+.icono-exito {
+    font-size: 5rem;
+    color: var(--success);
+    margin-bottom: 20px;
+    animation: bounce 1s;
+}
+
+.mensaje-exito {
+    background: linear-gradient(135deg, #d4edda, #c3e6cb);
+    padding: 30px;
+    border-radius: 15px;
+    margin: 30px 0;
+    border-left: 5px solid var(--success);
+    text-align: left;
+}
+
+.resumen-cita {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.detalle-cita {
+    background: var(--gray-light);
+    padding: 30px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+    align-items: flex-start;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    font-weight: 700;
+    color: var(--primary);
+    flex: 1;
+}
+
+.info-value {
+    color: var(--dark);
+    flex: 2;
+    text-align: right;
+}
+
+.precio-total {
+    font-weight: bold;
+    color: var(--primary);
+    font-size: 1.2rem;
+}
+
+.instrucciones {
+    background: var(--light);
+    padding: 25px;
+    border-radius: 10px;
+    margin: 30px 0;
+    border-left: 5px solid var(--warning);
+}
+
+.instrucciones h4 {
+    color: var(--primary);
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.instrucciones ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.instrucciones li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
+.acciones-finales {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+/* Footer */
+.footer {
+    background: var(--dark);
+    color: var(--white);
+    padding: 25px;
+    text-align: center;
+}
+
+.contacto {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.contacto i {
+    margin-right: 8px;
+    color: var(--accent);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-20px);
+    }
+    60% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .selector-fecha {
+        grid-template-columns: 1fr;
+    }
+    
+    .grid-servicios,
+    .grid-barberos {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        border-radius: 10px;
+    }
+    
+    .header {
+        padding: 20px;
+    }
+    
+    .contenido-principal {
+        padding: 20px;
+    }
+    
+    .formulario-reserva {
+        padding: 25px;
+    }
+    
+    .logo h1 {
+        font-size: 1.8rem;
+    }
+    
+    .circulo {
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+    
+    .pasos {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    
+    .linea {
+        display: none;
+    }
+    
+    .botones-navegacion {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .acciones-finales {
+        flex-direction: column;
+    }
+    
+    .contacto {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Estados de validación */
+.campo-valido {
+    border-color: var(--success) !important;
+}
+
+.campo-invalido {
+    border-color: var(--danger) !important;
+}
+
+.mensaje-error {
+    color: var(--danger);
+    font-size: 0.875rem;
+    margin-top: 5px;
+    display: none;
+}
+
+/* Contador de tiempo */
+#contador-reserva {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: var(--warning);
+    color: #000;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+    box-shadow: var(--shadow);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    animation: pulse 2s infinite;
+}
+
+#contador-reserva.critico {
+    background: var(--danger);
+    color: var(--white);
+    animation: pulse 1s infinite;
+}

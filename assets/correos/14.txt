@@ -1,0 +1,12 @@
+CONFIRMACIÓN DE CITA #14
+================================
+Cliente: Cliente 1000
+Email: yol1000a@gmail.com
+Teléfono: 7066184250
+Servicio: Barba Digital
+Fecha: 10/02/2026
+Hora: 04:00 PM
+Duración: 30 minutos
+Barbero: Específico
+Estado: Registrada
+Fecha de registro: 08/02/2026 18:45:56

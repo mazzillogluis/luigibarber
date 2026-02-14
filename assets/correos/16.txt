@@ -1,0 +1,12 @@
+CONFIRMACIÓN DE CITA #16
+================================
+Cliente: cita 16
+Email: cita16@gmail.com
+Teléfono: 83838488488
+Servicio: Barba Digital
+Fecha: 19/02/2026
+Hora: 03:00 PM
+Duración: 30 minutos
+Barbero: Específico
+Estado: Registrada
+Fecha de registro: 08/02/2026 19:06:43

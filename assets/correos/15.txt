@@ -1,0 +1,12 @@
+CONFIRMACIÓN DE CITA #15
+================================
+Cliente: jose jose
+Email: jose@gmail.com
+Teléfono: 123455667890
+Servicio: Afeitado Clásico
+Fecha: 14/02/2026
+Hora: 09:00 AM
+Duración: 45 minutos
+Barbero: Asignación automática
+Estado: Registrada
+Fecha de registro: 08/02/2026 18:48:35

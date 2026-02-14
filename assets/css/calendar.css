@@ -1,0 +1,133 @@
+/* Estilos específicos para FullCalendar */
+.fc {
+    font-family: 'Exo 2', sans-serif;
+}
+
+.fc .fc-toolbar-title {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--accent-color);
+    font-size: 1.5rem;
+}
+
+.fc .fc-button {
+    background: rgba(108, 99, 255, 0.2);
+    border: 1px solid var(--primary-color);
+    color: var(--light-color);
+    transition: all 0.3s ease;
+}
+
+.fc .fc-button:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+.fc .fc-button-primary:not(:disabled).fc-button-active,
+.fc .fc-button-primary:not(:disabled):active {
+    background: var(--gradient);
+    border-color: transparent;
+}
+
+.fc .fc-daygrid-day-number,
+.fc .fc-col-header-cell-cushion {
+    color: var(--light-color);
+    text-decoration: none;
+}
+
+.fc .fc-daygrid-day.fc-day-today {
+    background: rgba(108, 99, 255, 0.1);
+}
+
+.fc .fc-daygrid-day.fc-day-today .fc-daygrid-day-number {
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+.fc-theme-standard .fc-scrollgrid,
+.fc-theme-standard td,
+.fc-theme-standard th {
+    border-color: rgba(108, 99, 255, 0.3);
+}
+
+.fc .fc-daygrid-event {
+    border-radius: 5px;
+    border: none;
+    padding: 2px 5px;
+}
+
+.fc .fc-event-title {
+    font-weight: 600;
+}
+
+.fc .fc-event-time {
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+.fc .fc-popover {
+    background: var(--dark-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 10px;
+}
+
+.fc .fc-popover-header {
+    background: rgba(108, 99, 255, 0.1);
+    color: var(--accent-color);
+    border-bottom: 1px solid var(--primary-color);
+}
+
+.fc .fc-more-popover .fc-popover-body {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* Tooltip personalizado para eventos */
+.fc-event-tooltip {
+    background: var(--dark-color);
+    border: 2px solid var(--primary-color);
+    border-radius: 10px;
+    padding: 15px;
+    color: var(--light-color);
+    max-width: 300px;
+    z-index: 1000;
+}
+
+.fc-event-tooltip h4 {
+    color: var(--accent-color);
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.fc-event-tooltip p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
+
+.fc-event-tooltip .status-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .fc .fc-toolbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .fc .fc-toolbar-title {
+        font-size: 1.2rem;
+    }
+    
+    .fc .fc-button {
+        padding: 5px 10px;
+        font-size: 0.9rem;
+    }
+    
+    .fc .fc-daygrid-day-number {
+        font-size: 0.8rem;
+    }
+}

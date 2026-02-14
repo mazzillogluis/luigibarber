@@ -1,0 +1,12 @@
+CONFIRMACIÓN DE CITA #18
+================================
+Cliente: Cliente 6
+Email: yola@gmail.com
+Teléfono: 7066184250
+Servicio: Corte Totuma
+Fecha: 20/02/2026
+Hora: 04:30 PM
+Duración: 30 minutos
+Barbero: Específico
+Estado: Registrada
+Fecha de registro: 08/02/2026 20:18:32

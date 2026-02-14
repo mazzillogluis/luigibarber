@@ -1,0 +1,9 @@
+[08-Feb-2026 19:25:18 Europe/Berlin] PHP Warning:  Undefined array key "datos_cliente" in C:\xampp3\htdocs\barberia_futurista\reserva_citas.php on line 994
+[08-Feb-2026 19:25:18 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp3\htdocs\barberia_futurista\reserva_citas.php on line 994
+[08-Feb-2026 19:25:18 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp3\htdocs\barberia_futurista\reserva_citas.php on line 994
+[08-Feb-2026 19:25:18 Europe/Berlin] PHP Warning:  Undefined array key "datos_cliente" in C:\xampp3\htdocs\barberia_futurista\reserva_citas.php on line 1001
+[08-Feb-2026 19:25:18 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp3\htdocs\barberia_futurista\reserva_citas.php on line 1001
+[08-Feb-2026 19:25:18 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp3\htdocs\barberia_futurista\reserva_citas.php on line 1001
+[08-Feb-2026 19:25:18 Europe/Berlin] PHP Warning:  Undefined array key "datos_cliente" in C:\xampp3\htdocs\barberia_futurista\reserva_citas.php on line 1008
+[08-Feb-2026 19:25:18 Europe/Berlin] PHP Warning:  Trying to access array offset on value of type null in C:\xampp3\htdocs\barberia_futurista\reserva_citas.php on line 1008
+[08-Feb-2026 19:25:18 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp3\htdocs\barberia_futurista\reserva_citas.php on line 1008
